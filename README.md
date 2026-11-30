@@ -14,6 +14,9 @@ Script en Python que pide nombre y edad al usuario, valida que la edad sea un n�
 - Cómo usar `while True` junto con `try/except` para validar datos y evitar que el programa explote.
 - Uso básico de condicionales `if/else` y de la función `exit()`.
 
+## Actualizacion
+- Agregada validación de nombre vacío, mejora de orden y validacion.
+
 ## Qué me costó
 - Entender por qué el str() del nombre era redundante.
 - Pasar de funciones que leen variables globales a funciones con parámetros.
