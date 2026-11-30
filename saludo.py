@@ -4,8 +4,12 @@ def saludo_edad(edad):
     print("Tienes " + str(edad) + " años.")
 def resumen(nombre, edad):
     print("Tus datos personales son: Nombre: " + nombre + ". Edad: " + str(edad))
+
+nombre = ""
 print("Hello World")
-nombre = input("Como te llamas?")
+while nombre == "":
+    nombre = input("Como te llamas?")
+
 while True:
     try:
         edad = int(input("Cuantos años tienes?"))
