@@ -6,7 +6,20 @@ def resumen(nombre, edad):
     print("Tus datos personales son: Nombre: " + nombre + ". Edad: " + str(edad))
 print("Hello World")
 nombre = input("Como te llamas?")
-edad = int(input("Cuantos años tienes?"))
+while True:
+    try:
+        edad = int(input("Cuantos años tienes?"))
+
+        break
+    except ValueError:
+        print("Eso no es un número, pedazo de bestia, intentá de nuevo")
+
+if edad >= 18:
+    print("Sos mayor de edad, podés programar tranquilo")
+else:
+    print("Sos menor, andá a estudiar matemáticas primero")
+    exit()
+
 saludo_nombre(nombre)
 saludo_edad(edad)
 resumen(nombre, edad)
