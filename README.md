@@ -22,5 +22,9 @@ Script en Python que pide nombre y edad al usuario, valida que la edad sea un n�
 - Pasar de funciones que leen variables globales a funciones con parámetros.
 - Acordarme de que si uso `sys.exit()` tengo que importar el módulo `sys` (por eso terminé usando `exit()`).
 
+# Script de menu.
+
+- actualizacion para que sea un sistema de menu cerrado.
+
 ## Sobre el autor
 Hola, hola, Este es mi primer proyecto práctico de Python. Sé que hay cosas por mejorar, pero todo el código está probado y no hay errores, Bendiciones
