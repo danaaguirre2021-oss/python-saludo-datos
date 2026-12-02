@@ -25,6 +25,7 @@ Script en Python que pide nombre y edad al usuario, valida que la edad sea un n�
 # Script de menu.
 
 - actualizacion para que sea un sistema de menu cerrado.
+- actualizacion de borrar usuario.
 
 ## Sobre el autor
 Hola, hola, Este es mi primer proyecto práctico de Python. Sé que hay cosas por mejorar, pero todo el código está probado y no hay errores, Bendiciones
