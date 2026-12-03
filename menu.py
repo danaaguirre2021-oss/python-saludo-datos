@@ -20,9 +20,9 @@ estado = ""
 nombre = ""
 edad = 0
 
-while estado != "4":
+while estado != "5":
     print("\nHola, bienvenido")
-    estado = input("\n¿Que te gustaria hacer? (1= ingresar usuario, 2= resumen de datos, 3= borrar un usuario, 4= salir del programa): ")
+    estado = input("\n¿Que te gustaria hacer? (1= ingresar usuario, 2= resumen de datos, 3= borrar un usuario, 4= ver lista, 5= salir del programa): ")
     
     if estado == "1":
         opcion = ""
@@ -51,7 +51,6 @@ while estado != "4":
                 opcion = input("Desea añadir a otra persona? (s/n): ").lower()
                 
     elif estado == "2":
-        if mostrar_lista(usuarios):
             print("\n--- Resumen detallado ---")
             for persona in usuarios:
                 resumen(persona)
@@ -69,6 +68,8 @@ while estado != "4":
             if not encontrado:
                 print("No encontré a nadie con ese nombre.")
     elif estado == "4":
+        mostrar_lista(usuarios)
+    elif estado == "5":
         print("\nSaliendo del programa...")
     else:
         print("\nRespuesta no valida.")
